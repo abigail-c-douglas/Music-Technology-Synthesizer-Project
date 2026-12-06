@@ -1,0 +1,18 @@
+# Python virtual environment
+synth_env/
+venv/
+__pycache__/
+*.pyc
+
+# Compiled C++ executable
+synthproj
+
+# macOS files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+
+*.swp 
