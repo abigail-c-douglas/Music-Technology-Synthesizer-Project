@@ -159,7 +159,7 @@ class SynthGUI(QMainWindow):
         """)
 
         layout.addWidget(self.status)
-        layout.addStretch()
+        layout.addStretch()p
 
         #main style 
 
