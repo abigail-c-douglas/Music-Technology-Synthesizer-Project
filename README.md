@@ -1,26 +1,32 @@
-If getting 'SDL3/SDL.h' file not found error:
+# Synthesizer Project
 
-`
+A C++ synthesizer using SDL3 with a Python GUI.
+
+## C++ Setup (SDL3)
+
+If you encounter the `SDL3/SDL.h: file not found` error, install SDL3 using Homebrew:
+
+```bash
 brew install sdl3
-`
+```
 
-Compiler that worked on my computer:
-`
+Compile the C++ program from the main project directory:
+
+```bash
 g++ -std=c++17 main.cpp -o synthproj $(pkg-config --cflags --libs sdl3)
-`
+```
 
-Then after compiling, run in terminal: 
-`
+Run the compiled synthesizer:
+
+```bash
 ./synthproj
-`
+```
 
-# VIRTUAL ENVIRONMENT
-
-## 1. Set Up the Python Environment
+## Python Virtual Environment
 
 Make sure Python 3 is installed.
 
-From the main project directory, create a virtual environment:
+Create a virtual environment from the main project directory:
 
 ```bash
 python3 -m venv synth_env
@@ -35,11 +41,21 @@ source synth_env/bin/activate
 
 **Windows (PowerShell):**
 ```powershell
-eeg_env\Scripts\Activate.ps1
+.\synth_env\Scripts\Activate.ps1
 ```
 
-Install the project requirements:
+Install the required Python packages:
 
 ```bash
 pip install -r requirements.txt
 ```
+
+## Running the GUI
+
+After activating the virtual environment, launch the Python GUI:
+
+```bash
+python gui.py
+```
+
+The GUI automatically launches the C++ synthesizer.
